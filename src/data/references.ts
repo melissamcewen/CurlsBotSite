@@ -2169,5 +2169,60 @@ Episode 380: Patented ingredients, porosity, quats and more */
     date: '2024',
     source: 'The Beauty Brains',
   },
+  /* Beauty brains episode 343 https://www.patreon.com/thebeautybrains/posts/episode-343-can-89983611? */
+  '197': {
+    id: '197',
+    url: 'https://www.patreon.com/thebeautybrains/posts/episode-343-can-89983611?',
+    title: 'Episode 343: Can hair bond builders really repair hair?',
+    type: 'science',
+    author: 'The Beauty Brains',
+    date: '2023',
+    source: 'The Beauty Brains',
+  },
 
+  /* Commission Regulation (EU) No 866/2014 of 8 August 2014 Amending Annexes III, V and VI to Regulation (EC) No 1223/2009 of the European Parliament and the Council on Cosmetic Products  Text with EEA Relevance. Vol 238. 2014. Accessed December 9, 2026. http://data.europa.eu/eli/reg/2014/866/oj */
+  '198': {
+    id: '198',
+    url: 'http://data.europa.eu/eli/reg/2014/866/oj',
+    title:
+      'Commission Regulation (EU) No 866/2014 of 8 August 2014 Amending Annexes III, V and VI to Regulation (EC) No 1223/2009 of the European Parliament and the Council on Cosmetic Products',
+    type: 'science',
+    author: 'European Commission',
+    date: '2014',
+    source: 'Official Journal of the European Union',
+  },
+  /* Johnson, Wilbur, et al. "Safety Assessment of Polyquaternium-22 and Polyquarternium-39 as Used in Cosmetics." International Journal of Toxicology, vol. 35, 2016, pp. 47S-53S, https://doi.org/10.1177/1091581816669116. */
+  '199': {
+    id: '199',
+    url: 'https://doi.org/10.1177/1091581816669116',
+    title:
+      'Safety Assessment of Polyquaternium-22 and Polyquarternium-39 as Used in Cosmetics',
+    type: 'science',
+    author: 'Johnson, Wilbur, et al.',
+    date: '2016',
+    source: 'International Journal of Toxicology',
+  },
+
+/* Uter W, Aalto-Korte K, Agner T, et al. The epidemic of methylisothiazolinone contact allergy in Europe: follow-up on changing exposures. Journal of the European Academy of Dermatology and Venereology. 2020;34(2):333-339. doi:10.1111/jdv.15875 */
+  '200': {
+    id: '200',
+    url: 'https://doi.org/10.1111/jdv.15875',
+    title:
+      'The epidemic of methylisothiazolinone contact allergy in Europe: follow-up on changing exposures',
+    type: 'science',
+    author: 'Uter, Wilbur, et al.',
+    date: '2020',
+    source: 'Journal of the European Academy of Dermatology and Venereology',
+  },
+
+  /* The Beauty Brains, Episode 375 https://www.patreon.com/thebeautybrains/posts/episode-375-is-112913646 */
+  '201': {
+    id: '201',
+    url: 'https://www.patreon.com/thebeautybrains/posts/episode-375-is-112913646',
+    title: 'Episode 375: Is hair loss from shampoo real?',
+    type: 'science',
+    author: 'The Beauty Brains',
+    date: '2024',
+    source: 'The Beauty Brains',
+  },
 };

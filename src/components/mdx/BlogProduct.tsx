@@ -232,7 +232,7 @@ export function BlogProduct({
                   }}
                 >
                   <Sparkles className="w-4 h-4 md:w-5 md:h-5" />
-                  Try a sample
+                  Sample from Curls Monthly
                 </a>
               )}
             </div>
