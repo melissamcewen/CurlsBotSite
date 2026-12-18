@@ -52,6 +52,26 @@ export default function TikTokPage() {
           </div>
         </section>
 
+        { /* blog /blog/rinse-off-conditioners-as-leave-ins */}
+        <Link
+          href="/blog/rinse-off-conditioners-as-leave-ins"
+          className="group block rounded-2xl border border-base-300 bg-base-100 p-4 hover:bg-base-200/50 transition mb-6"
+        >
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-full bg-base-200 grid place-items-center shrink-0">
+              <BookOpen className="w-4 h-4" aria-hidden="true" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-base font-medium">
+                Rinse-Off Conditioners as Leave-In Conditioners
+              </div>
+              <div className="text-sm text-base-content/60 truncate">
+                Can you use a rinse-off conditioner as a leave-in? Here&apos;s what the science says about using rinse-off conditioners as leave-ins.
+              </div>
+            </div>
+          </div>
+        </Link>
+
         {/* blog/guide-to-wavy-hair */}
         <Link
           href="/blog/guide-to-wavy-hair"
